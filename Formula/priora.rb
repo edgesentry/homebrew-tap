@@ -1,17 +1,29 @@
 class Priora < Formula
   desc "Collect public robotics metadata into Parquet and query it as a local graph"
   homepage "https://github.com/edgesentry/priora"
-  url "https://github.com/edgesentry/priora/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d4ac95b53620d398d28b7f0ed177012b65ba725f3e0054046cfaa0486779d31f"
   license "Apache-2.0"
 
-  depends_on "rust" => :build
+  on_macos do
+    on_arm do
+      url "https://github.com/edgesentry/priora/releases/download/v0.1.3/priora-0.1.3-macos-arm64.tar.gz"
+      sha256 "f81085f3071e6628dbd006d757f1782c563736232d08c734606aab47edeec9d2"
+    end
+  end
+
+  on_linux do
+    on_intel do
+      url "https://github.com/edgesentry/priora/releases/download/v0.1.3/priora-0.1.3-linux-x86_64.tar.gz"
+      sha256 "c5e2c7773f787f2c4b4b161be407bc24886899c4afa21c2f3000c67e857445c9"
+    end
+  end
 
   def install
-    system "cargo", "install", *std_cargo_args
+    bin.install "priora"
   end
 
   test do
-    assert_match "schema", shell_output("#{bin}/priora --help")
+    help = shell_output("#{bin}/priora --help")
+    assert_match "schema", help
+    assert_match "query", help
   end
 end
