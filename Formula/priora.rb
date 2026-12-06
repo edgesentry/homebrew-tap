@@ -5,15 +5,15 @@ class Priora < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/edgesentry/priora/releases/download/v0.1.6/priora-0.1.6-macos-arm64.tar.gz"
-      sha256 "fd2f26be7746f7f2dd5135881ea9a108bf413bc5ee7abf515cb28350d6fcb4e8"
+      url "https://github.com/edgesentry/priora/releases/download/v0.1.7/priora-0.1.7-macos-arm64.tar.gz"
+      sha256 "6e5cda5bd25636fe108ffe531b24845852dd3034022d181e30b89b18d3ce533f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/edgesentry/priora/releases/download/v0.1.6/priora-0.1.6-linux-x86_64.tar.gz"
-      sha256 "8ff4ee8cf72412bb626723abce6bd0cbcf947b3d3a16f7bd0488591d4e3b1426"
+      url "https://github.com/edgesentry/priora/releases/download/v0.1.7/priora-0.1.7-linux-x86_64.tar.gz"
+      sha256 "574dcd6be8900233b9b3e845f4cd30754819ddd4a095c95118c2cf66ca5f4de9"
     end
   end
 
