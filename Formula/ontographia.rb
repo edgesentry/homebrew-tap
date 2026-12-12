@@ -5,15 +5,15 @@ class Ontographia < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/edgesentry/ontographia/releases/download/v0.1.8/ontographia-0.1.8-macos-arm64.tar.gz"
-      sha256 "be3035624134dea7a9ad3a4348b18e5d13e850fd02ff45aaf4e8219fc3b86920"
+      url "https://github.com/edgesentry/ontographia/releases/download/v0.1.13/ontographia-0.1.13-macos-arm64.tar.gz"
+      sha256 "a056a6d6fbb77d6144867b8c46d1ddef5d2619852fc51bddf3da42d0ec3e78e8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/edgesentry/ontographia/releases/download/v0.1.8/ontographia-0.1.8-linux-x86_64.tar.gz"
-      sha256 "60b972453beffbcf2a8400e9084981c8b40f57ab7ec07624baebd9216d36a721"
+      url "https://github.com/edgesentry/ontographia/releases/download/v0.1.13/ontographia-0.1.13-linux-x86_64.tar.gz"
+      sha256 "0332d253f86101ea4c0e4fe1d6c5dd4f98eafdb62447a72a811a1f6b7ebc9eaf"
     end
   end
 
