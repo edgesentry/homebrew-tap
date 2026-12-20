@@ -11,6 +11,7 @@ brew tap edgesentry/tap
 | [`eds`](Formula/eds.rb) | EdgeSentry audit / IFC inspection CLI ([edgesentry-rs](https://github.com/edgesentry/edgesentry-rs)) |
 | [`ontographia`](Formula/ontographia.rb) | Ontology → Intent → Cypher 25 CLI ([ontographia](https://github.com/edgesentry/ontographia)). Command: `otg`. |
 | [`priora`](Formula/priora.rb) | Collect public robotics metadata into Parquet and query it as a local graph ([priora](https://github.com/edgesentry/priora)) |
+| [`engraphia`](Formula/engraphia.rb) | Offline integrity and provenance checks for STEP, ReqIF, CalculiX, and QIF ([engraphia](https://github.com/edgesentry/engraphia)) |
 
 ### Install
 
